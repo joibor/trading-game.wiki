@@ -1,22 +1,22 @@
-Trading game 🎉 
+# Trading game 🎉 
 
-Outils 🧰
+### Outils 🧰
 
 - Backend AppWrite realtime
 - React
 
-Sources qui peux m’aider
+### Sources qui peux m’aider
 
 - Générer un lineChart + ajout de la data chaque seconde (https://www.amcharts.com/demos/line-chart-adding-data-every-second/) 
 - AppWrite backend (https://appwrite.io/)
 - React.js (https://fr.reactjs.org/)
 
 
-Sujet
+### Sujet
 
 - Créer un système boursier (comme dans From Hero To Zéro) en réal Time multi-joueur avec un classement.
 
-Les fonctionnalités :
+### Les fonctionnalités
 
 - Un graphique sur la paire EUR/USD (fake indice), qui évolue dans le temps. (En cours)
 - Pouvoir passer des ordres d’achat ou de vente
@@ -26,7 +26,7 @@ Les fonctionnalités :
 - … ?
 
 
-Comment procéder ? 
+### Comment procéder ? 
 
 Alpha
 - Créer un front React  ✅ 
