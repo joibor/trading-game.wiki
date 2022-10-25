@@ -10,6 +10,7 @@
 - Générer un lineChart + ajout de la data chaque seconde (https://www.amcharts.com/demos/line-chart-adding-data-every-second/) 
 - AppWrite backend (https://appwrite.io/)
 - React.js (https://fr.reactjs.org/)
+- Free Forex API (https://www.freeforexapi.com/api/live?pairs=EURGBP)
 
 
 ### Sujet
